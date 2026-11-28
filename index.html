@@ -175,6 +175,12 @@ html[lang="hi"] :is(.b1,.b2){font-family:"Noto Sans Devanagari",sans-serif;font-
 .plb img{display:block;max-width:100%;max-height:calc(100dvh - 5rem);width:auto;height:auto;margin:auto;border-radius:4px}
 .pclose{position:fixed;top:max(.8rem,env(safe-area-inset-top,0px));right:max(.8rem,env(safe-area-inset-right,0px));z-index:101;display:inline-flex;align-items:center;gap:.45rem;border:0;background:#fff;color:#14182e;font:700 .95rem var(--display),"Noto Sans Bengali","Noto Sans Devanagari",sans-serif;padding:.6rem 1rem;border-radius:999px;cursor:pointer}
 .pclose svg{width:18px;height:18px}
+
+.pvrow{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:.7rem}
+.pvrow .pv{margin-top:0}
+.rg{display:inline-flex;align-items:center;gap:.45rem;border:2px solid var(--prop);background:var(--prop);color:#fff;font:700 .9rem var(--display),"Noto Sans Bengali","Noto Sans Devanagari",sans-serif;padding:.45rem .9rem;border-radius:999px;text-decoration:none;cursor:pointer}
+.rg:hover{filter:brightness(1.12)}
+.rg svg{width:16px;height:16px;flex:none}
 </style>
 </head>
 <body>
@@ -418,7 +424,7 @@ html[lang="hi"] :is(.b1,.b2){font-family:"Noto Sans Devanagari",sans-serif;font-
   <section id="events">
     <h2>Upcoming events</h2>
     <div class="events">
-      <div class="ev"><time>Date to be set</time><div><h3>UNMUTE ’27 - Elocution, extempore and debate</h3><p>Teams from the college participate in a battle of eloquence and logic.</p><button type="button" class="pv" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7M21 3l-8 8M10 21H3v-7M3 21l8-8"/></svg><span>View poster</span></button></div></div>
+      <div class="ev"><time>Date to be set</time><div><h3>UNMUTE ’27 - Elocution, extempore and debate</h3><p>Teams from the college participate in a battle of eloquence and logic.</p><div class="pvrow"><button type="button" class="pv" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7M21 3l-8 8M10 21H3v-7M3 21l8-8"/></svg><span>View poster</span></button><a class="rg" href="https://tally.so/r/7XN89P" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Register</span></a></div></div></div>
       <div class="ev"><time>Date to be set</time><div><h3>Intra-college Oxford debate</h3><p>Teams from the college argue for and against the motion.</p></div></div>
       
       
@@ -602,6 +608,7 @@ html[lang="hi"] :is(.b1,.b2){font-family:"Noto Sans Devanagari",sans-serif;font-
   ["#join p",["আপনার নাম, বর্ষ ও বিভাগ আমাদের পাঠান। আমরা পরবর্তী সেশনের সময় ও প্রথম প্রস্তাব জানিয়ে উত্তর দেব।"],["हमें अपना नाम, वर्ष और विभाग भेजें। हम अगले सत्र का समय और पहला प्रस्ताव बताते हुए उत्तर देंगे।"]],
   [".pv span",["পোস্টার দেখুন"],["पोस्टर देखें"]],
   [".pclose span",["ছোট করুন"],["छोटा करें"]],
+  [".rg span",["নিবন্ধন করুন"],["पंजीकरण करें"]],
   [".cta a:first-child",["সংসদকে ইমেইল করুন"],["सोसायटी को ईमेल करें"]]
   ];
   var F={bn:["বিদ্যাসাগর কলেজ, ১৭ বিধান সরণি","কলকাতা - ৭০০ ০০৬"],hi:["विद्यासागर कॉलेज, 17, बिधान सरणि","कोलकाता - 700 006"]};
