@@ -90,26 +90,10 @@ h3{font-family:var(--display);font-weight:700;font-size:1.2rem;margin:0 0 .4rem}
 @media (prefers-reduced-motion:no-preference){.dot{animation:blink 1.4s ease-in-out infinite}}
 .jump a{display:inline-flex;align-items:center;background:var(--ink);color:var(--bg);font:700 1rem var(--display);padding:.8rem 1.3rem;border-radius:4px;text-decoration:none}
 .jump a:hover{background:var(--brass);color:#14182e}
-.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
-table{border-collapse:collapse;width:100%;min-width:640px;font-size:.98rem;line-height:1.5}
-th,td{text-align:left;padding:.8rem 1rem;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-family:var(--display);font-weight:700}
-tr:last-child td{border-bottom:0}
-td:first-child{font-family:var(--display);font-weight:700;white-space:nowrap}
 .pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem 2rem;margin:2rem 0 0}
 .pairs div{border-left:4px solid var(--brass);padding-left:1rem}
 .pairs dt{font-family:var(--display);font-weight:700}
 .pairs dd{margin:.15rem 0 0;color:var(--muted)}
-.go{display:inline-block;padding:.35rem .85rem;border:2px solid var(--ink);border-radius:4px;font:700 .9rem var(--display);text-decoration:none;white-space:nowrap}
-.go:hover{background:var(--ink);color:var(--bg)}
-.guide{margin-top:2.75rem;padding-top:2rem;border-top:1px solid var(--line)}
-.guide h3{font-size:1.5rem;margin-bottom:.6rem}
-.guide h4{font-family:var(--display);font-weight:700;font-size:1.05rem;margin:1.5rem 0 .3rem}
-.guide ul{margin:.4rem 0 .5rem;padding-left:1.2rem;color:var(--muted)}
-.guide li{margin-bottom:.3rem}
-.guide .tbl{margin:1rem 0}
-.guide p{margin:.4rem 0}
-.src{font-size:.92rem;color:var(--muted)}
 .events{border-top:1px solid var(--line)}
 .ev{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
 .ev time{font-family:var(--display);font-weight:700;color:var(--prop)}
@@ -188,7 +172,7 @@ html[lang="hi"] :is(.b1,.b2){font-family:"Noto Sans Devanagari",sans-serif;font-
 <div class="wrap">
   <nav aria-label="Main">
     <b><svg class="mk" aria-hidden="true"><use href="#mark"/></svg><span class="wm"><span class="b1">Vidyasagar College</span><span class="b2">Debating Society</span></span></b>
-    <div><a href="#formats">Formats</a><a href="#classes">Classification</a><a href="#guides">Guides</a><a href="#basics">How it works</a><a href="#history">History</a><a href="#events">Events</a><a href="#join">Join</a></div>
+    <div><a href="#formats">What we do</a><a href="#basics">How it works</a><a href="#history">History</a><a href="#events">Events</a><a href="#join">Join</a></div>
   </nav>
 
   <header>
@@ -207,183 +191,10 @@ html[lang="hi"] :is(.b1,.b2){font-family:"Noto Sans Devanagari",sans-serif;font-
   <div class="jump"><div class="next"><i class="dot" aria-hidden="true"></i><span class="nl">Next up</span><span class="nt" id="nextEv">UNMUTE ’27 - Elocution, extempore and debate</span></div><a href="#events">Jump to the event calendar</a></div>
 
   <section id="formats">
-    <h2>Debate formats we practise</h2>
+    <h2>What we do</h2>
     <div class="cols">
-      <div class="col"><h3>British Parliamentary</h3><p>Four teams of two in one room. Each team argues for its own position and against the other three.</p></div>
-      <div class="col"><h3>Asian Parliamentary</h3><p>Two teams of three with reply speeches. The format rewards clear structure and direct clash.</p></div>
-      <div class="col"><h3>Oxford</h3><p>Two teams argue for and against a motion. The audience votes before and after the debate, and the side that moves more minds wins.</p></div>
+      <div class="col"><h3>Debate</h3><p>The society practises competitive debate, chiefly in the Oxford format. Other formats, such as British Parliamentary and Asian Parliamentary, also exist, but the society does not concentrate on them. The Oxford format places greater emphasis on eloquence, reasoning, rhetoric and other elements of speaking style.</p></div>
       <div class="col"><h3>Extempore and elocution</h3><p>Short prepared and unprepared speeches in English, Bangla and Hindi for members who want to start smaller.</p></div>
-    </div>
-  </section>
-
-  <section id="classes">
-    <h2>Classification of the formats</h2>
-    <p class="lead" style="margin-top:0">Debate formats differ in team size, preparation time, who decides the result and whether speakers work alone. Timings vary between tournaments, so the table gives typical values.</p>
-    <div class="tbl" style="margin-top:1.5rem">
-      <table>
-        <thead><tr><th>Format</th><th>Participants</th><th>Preparation</th><th>Decided by</th><th>Learn more</th></tr></thead>
-        <tbody>
-          <tr><td>British Parliamentary</td><td>Four teams of two in one round. Opening Government, Opening Opposition, Closing Government and Closing Opposition each give two speeches of about seven minutes.</td><td>About 15 minutes after the motion is announced</td><td>A panel ranks all four teams from first to fourth</td><td><a class="go" href="#guide-bp">Know more</a></td></tr>
-          <tr><td>Asian Parliamentary</td><td>Two teams of three. Each speaker gives a substantive speech and one speaker per team gives a shorter reply speech.</td><td>Commonly 30 minutes after the motion is announced</td><td>A panel picks the winning team</td><td><a class="go" href="#guide-ap">Know more</a></td></tr>
-          <tr><td>Oxford</td><td>Two teams, with the number of speakers set by the organisers. Audience questions often follow the speeches.</td><td>Often prepared in advance, since the motion is usually circulated earlier</td><td>The audience votes before and after, and the larger swing wins</td><td><a class="go" href="#guide-oxford">Know more</a></td></tr>
-          <tr><td>Extempore</td><td>One speaker on a topic given on the spot.</td><td>A few minutes or none</td><td>A judge scores content, structure and delivery</td><td></td></tr>
-          <tr><td>Elocution</td><td>One speaker delivering a prepared piece, original or recited.</td><td>Prepared at home</td><td>A judge scores voice, pronunciation, pace and expression</td><td></td></tr>
-        </tbody>
-      </table>
-    </div>
-    <dl class="pairs">
-      <div><dt>By number of speakers</dt><dd>Team formats: British Parliamentary, Asian Parliamentary and Oxford. Individual formats: extempore and elocution.</dd></div>
-      <div><dt>By preparation</dt><dd>Impromptu: extempore and the parliamentary formats, where the motion is announced shortly before the debate. Prepared: elocution and most Oxford debates.</dd></div>
-      <div><dt>By who decides</dt><dd>A panel of judges decides the parliamentary formats. The audience decides Oxford debates. A single judge scores individual speakers.</dd></div>
-      <div><dt>By language</dt><dd>The society holds sessions in English, Bangla and Hindi.</dd></div>
-    </dl>
-  </section>
-
-  <section id="guides">
-    <h2>Format guides</h2>
-    <p class="lead" style="margin-top:0">Notes on how British Parliamentary, Asian Parliamentary and Oxford debates run, with the role of each speaker and the skills each format rewards.</p>
-
-    <div class="guide" id="guide-bp">
-      <h3>British Parliamentary</h3>
-      <p>Four teams of two debate in one round. Two teams support the motion and two oppose it. Each debater speaks once and the sides alternate. Speeches last five or seven minutes, depending on the tournament. The motion and each team position are announced together, and teams then get 15 minutes to prepare. A team must convince the judges that the motion should be supported or opposed, and that it gave better reasons than the other team on its own side.</p>
-      <p>A motion that starts with This House Believes states an idea or principle. One that starts with This House Would proposes a specific policy.</p>
-      <div class="tbl"><table>
-        <thead><tr><th>Order</th><th>Speaker</th><th>Job</th></tr></thead>
-        <tbody>
-          <tr><td>1</td><td>Prime Minister, Opening Government</td><td>Defines the motion as a concrete policy or idea and argues two or three contentions for it</td></tr>
-          <tr><td>2</td><td>Leader of the Opposition, Opening Opposition</td><td>Points out flaws in the arguments of the Prime Minister and adds independent arguments</td></tr>
-          <tr><td>3</td><td>Deputy Prime Minister, Opening Government</td><td>Rebuts the Leader of the Opposition and adds new arguments</td></tr>
-          <tr><td>4</td><td>Deputy Leader of the Opposition, Opening Opposition</td><td>Rebuts the whole Government case and adds new arguments</td></tr>
-          <tr><td>5</td><td>Member of Government, Closing Government</td><td>Gives the extension: new arguments and analysis, plus answers to outstanding Opposition points</td></tr>
-          <tr><td>6</td><td>Member of Opposition, Closing Opposition</td><td>Gives the extension for the Opposition and answers outstanding Government points</td></tr>
-          <tr><td>7</td><td>Government Whip, Closing Government</td><td>Summarises the debate and shows why the Government deserves to win</td></tr>
-          <tr><td>8</td><td>Opposition Whip, Closing Opposition</td><td>Summarises the debate and shows why the Opposition deserves to win</td></tr>
-        </tbody>
-      </table></div>
-      <h4>Building an argument</h4>
-      <ul>
-        <li><b>NAT:</b> Now (describe the status quo), Action (state the policy), Then (explain the result, how it differs from the status quo and why it is better or worse).</li>
-        <li><b>REEL:</b> Reason (a headline for the argument), Explanation (why the reason holds), Evidence, Link (why it matters to the wider claim).</li>
-        <li><b>IAE:</b> Idea, Analysis, Evidence. Keep asking why until the reasoning is complete, then add evidence.</li>
-        <li>Examples support reasoning and do not replace it. Recent examples work better than old ones, and hypothetical examples and personal anecdotes are the weakest. A speech full of statistics loses the judge.</li>
-      </ul>
-      <h4>Points of information</h4>
-      <p>A point of information is a short question or comment offered to a speaker on the other side. The offeror rises and says on this point, and the speaker accepts or declines. Most tournaments protect the first and last minute of each speech. A point should take no more than 15 seconds. Aim to take at least one point in each speech and offer at least two to every speaker on the other side. Never offer one to your partner or to the other team on your side.</p>
-      <h4>Rebuttal</h4>
-      <ul>
-        <li><b>Principles and assumptions:</b> if a principle falls, everything built on it falls with it.</li>
-        <li><b>Analysis:</b> the most common target. Speakers can rebuild with other reasons, so a hit here is rarely final.</li>
-        <li><b>Evidence and examples:</b> easy to dispute, but the other side can often replace the evidence.</li>
-        <li><b>Grammar and personal attacks:</b> do not use them.</li>
-        <li>To attack analysis, show one of these: now is not now (the status quo is misdescribed), now is not bad, the action is impossible, the action will not lead to the result, or the result is not better or worse. Link the points with even if, so each one stands on its own.</li>
-      </ul>
-      <h4>Extension and summary</h4>
-      <ul>
-        <li><b>Extension (third speakers):</b> bring a new framework, an important new fact, analysis with wide implications, an interest group not yet considered, or a new view of the principles. Stay consistent with the opening team.</li>
-        <li><b>Summary (final speakers):</b> no major new arguments. Pick two areas of clash, show why your side won them, answer the extension on the other side and support your partner.</li>
-      </ul>
-      <h4>Style</h4>
-      <ul>
-        <li>Be heard first, then vary volume to stress key points.</li>
-        <li>Speak slower than feels natural, and pause after an important point.</li>
-        <li>Make eye contact and work from notes instead of a script.</li>
-        <li>Avoid filler words, swaying and ending statements as if they were questions. Record yourself and listen back.</li>
-      </ul>
-      <p class="src">Adapted from the Cambridge Union Society Introductory Guide to Debating (2013), licensed CC BY-NC-SA 3.0. <a href="#classes">Back to the table</a></p>
-    </div>
-
-    <div class="guide" id="guide-ap">
-      <h3>Asian Parliamentary</h3>
-      <p>Two teams of three debate. The Government proposes and defends the motion and the Opposition refutes it. Constructive speeches run seven minutes and reply speeches run about five, and tournaments set their own timings. The order is Prime Minister, Leader of the Opposition, Deputy Prime Minister, Deputy Leader of the Opposition, Government Whip, Opposition Whip, then the Opposition reply and the Government reply.</p>
-      <p>In constructive speeches the other side may offer points of information from the end of the first minute to the start of the last minute. The speaker accepts or refuses each one. No points are allowed in reply speeches.</p>
-      <div class="tbl"><table>
-        <thead><tr><th>Speaker</th><th>Job</th></tr></thead>
-        <tbody>
-          <tr><td>Prime Minister</td><td>Defines the context and parameters, gives brief background, sets out the framework of the case and introduces the first argument</td></tr>
-          <tr><td>Leader of the Opposition</td><td>Accepts or challenges the definition (any challenge must come in this speech and no later), rebuts the Prime Minister, sets out the Opposition framework and introduces the first argument</td></tr>
-          <tr><td>Deputy Prime Minister</td><td>Rebuts the first Opposition argument and the rebuttals against the Prime Minister, then introduces the second and third arguments</td></tr>
-          <tr><td>Deputy Leader of the Opposition</td><td>Rebuts both Government speakers, answers rebuttals against the Leader of the Opposition and introduces the first and second arguments</td></tr>
-          <tr><td>Government Whip</td><td>Rebuts both Opposition speakers, answers the rebuttals against the earlier Government speakers, deepens the analysis and summarises the case. No new arguments, but new angles are welcome</td></tr>
-          <tr><td>Opposition Whip</td><td>Rebuts both Government speakers, answers the rebuttals against the earlier Opposition speakers, deepens the analysis and summarises the case. No new arguments</td></tr>
-        </tbody>
-      </table></div>
-      <h4>Framework and clash</h4>
-      <ul>
-        <li>If the Opposition accepts that a problem exists, its case should offer a solution or show that the Government proposal makes the problem worse.</li>
-        <li>The Prime Minister previews the order of arguments, including what the Deputy Prime Minister will cover.</li>
-      </ul>
-      <h4>Reply speech</h4>
-      <ul>
-        <li>Only the first or second speaker of a team can give it.</li>
-        <li>It is a comparative analysis of the strengths and weaknesses of both cases, and an openly biased oral adjudication of why the debate should go to your side.</li>
-        <li>Stress the issues your side won and handle the lost issues with care.</li>
-        <li>New examples that expand on earlier ones are usually allowed and keep the speech fresh.</li>
-        <li>The Opposition replies first and the Government closes the debate.</li>
-      </ul>
-      <p class="src">Based on the Asian Parliamentary rules and speaker roles in the SADEWA 2016 English debate regulations. The source gives unclear reply timings, so check them against the tournament rules. <a href="#classes">Back to the table</a></p>
-    </div>
-
-    <div class="guide" id="guide-oxford">
-      <h3>Oxford</h3>
-      <p>This guide follows a version used in school and college events: two teams, usually of three speakers, and a closing audience vote. The Affirmative team defends the motion, carries the burden of proof and cannot win just because the Negative team fails. The Negative team argues against the motion and carries the burden of rebuttal. Some Oxford events also take a vote before the debate and count the swing.</p>
-      <h4>Roles</h4>
-      <ul>
-        <li><b>Chair:</b> runs the debate, collects ballots and announces the result.</li>
-        <li><b>Captains:</b> each team picks one. Captains give the closing rebuttals.</li>
-        <li><b>Audience:</b> asks questions to both sides and votes on the motion.</li>
-        <li><b>Moderator:</b> reveals the issue, rules on points of clarification and keeps the debate orderly.</li>
-        <li><b>Timer:</b> rings a bell once for a one-minute warning and twice when time is up.</li>
-      </ul>
-      <h4>Three issues</h4>
-      <ul>
-        <li><b>Necessity:</b> is there a flaw in the status quo?</li>
-        <li><b>Beneficiality:</b> does adopting or rejecting the motion bring advantages?</li>
-        <li><b>Practicability:</b> is the proposal workable in law, public opinion and finance?</li>
-      </ul>
-      <div class="tbl"><table>
-        <thead><tr><th>Stage</th><th>What happens</th><th>Time (minutes)</th></tr></thead>
-        <tbody>
-          <tr><td>Opening</td><td>The Chair announces the motion and rules</td><td>2</td></tr>
-          <tr><td>Necessity</td><td>Constructive speech by A1, then questions to A1 from N2 or N3. Constructive speech by N1, then questions to N1 from A2 or A3</td><td>About 15</td></tr>
-          <tr><td>Beneficiality</td><td>The same pattern with A2 and N2 speaking</td><td>About 15</td></tr>
-          <tr><td>Practicability</td><td>The same pattern with A3 and N3 speaking</td><td>About 15</td></tr>
-          <tr><td>Audience</td><td>Each audience member speaks for up to one minute, with a comment or a question to any speaker</td><td>15</td></tr>
-          <tr><td>Rebuttals</td><td>The Negative Captain, then the Affirmative Captain, each sum up</td><td>3 each</td></tr>
-          <tr><td>Vote and result</td><td>The audience votes by paper ballot and writes a justification. The Chair announces that the motion is carried (Affirmative wins) or defeated (Negative wins)</td><td>About 20</td></tr>
-        </tbody>
-      </table></div>
-      <p>Constructive speeches last five to seven minutes and each questioning period lasts two.</p>
-      <h4>Judging weights</h4>
-      <ul>
-        <li>Delivery: 30%</li>
-        <li>Interpellation (the questioning): 30%</li>
-        <li>Evidence: 25%</li>
-        <li>Rebuttal: 15%</li>
-      </ul>
-      <h4>Constructive speech outline</h4>
-      <ul>
-        <li><b>Affirmative:</b> introduction, define the terms, describe the status quo and what is wrong with it, state your stand, then give the case line. State all arguments first, go back to strengthen each one and use transitions. Close with a conclusion.</li>
-        <li><b>Negative:</b> introduction, negate the proposition or show clash with it, rebut the arguments of the Affirmative speaker, then give the case line and a conclusion.</li>
-      </ul>
-      <h4>Interpellation</h4>
-      <ul>
-        <li>Questions focus on the speech just given. Keep them short, clear and courteous.</li>
-        <li>Both speakers stand and face the audience. Neither may consult a colleague once questioning starts.</li>
-        <li>A speaker may ask for an ambiguous, irrelevant or loaded question to be rephrased.</li>
-        <li>The questioner should not comment on the answer, and may politely cut off a nervous reply with a phrase such as that is enough information.</li>
-        <li>Questioning serves to clarify points, expose errors, obtain admissions, set up arguments and show the judge how sharp you are.</li>
-        <li>Ask a short question that gets a short answer. Do not ask a question the other side will not answer properly, such as so we win, right.</li>
-        <li>Answer concisely, refer back to what you already said and qualify your answers. Do not promise what you will do later, and say I am not sure at this time instead of I do not know.</li>
-      </ul>
-      <h4>Rebuttal</h4>
-      <ul>
-        <li>Name the fallacy or the incorrect statement clearly.</li>
-        <li>Do not make new arguments. Extend the positions from the constructive speeches.</li>
-        <li>Avoid repetition, avoid passing ships (clash directly with what the other side said) and avoid dumping a dozen responses on one argument.</li>
-        <li>Use signposting and group arguments into issue packages. Go for the issues you need to win.</li>
-        <li>Cross-apply arguments from elsewhere in the debate to answer a point you dropped.</li>
-      </ul>
-      <p class="src">Adapted from Oxford-style Debate by M. Moszoro. <a href="#classes">Back to the table</a></p>
     </div>
   </section>
 
@@ -393,9 +204,9 @@ html[lang="hi"] :is(.b1,.b2){font-family:"Noto Sans Devanagari",sans-serif;font-
       <div class="col"><h3>The motion</h3><p>Every debate starts with a statement, such as This house would ban private tuition for students below Class 8. One side supports the motion and the other opposes it, whatever the speakers personally think.</p></div>
       <div class="col"><h3>Burden of proof</h3><p>The proposition must show that the motion should be accepted. The opposition must show that it should not. Each side builds a case with definitions, arguments and examples.</p></div>
       <div class="col"><h3>Speeches</h3><p>Speakers deliver timed speeches in a fixed order. The first speakers set out the case, the middle speakers extend it and answer the other side, and the last speakers summarise the debate.</p></div>
-      <div class="col"><h3>Points of information</h3><p>In parliamentary formats, a speaker on the other side may stand and offer a short question or challenge. The speaker holding the floor can accept or decline. The first and last minute of each speech are protected from points.</p></div>
+      <div class="col"><h3>Points of information</h3><p>In some formats, a speaker on the other side may stand and offer a short question or challenge. The speaker holding the floor can accept or decline. The first and last minute of each speech are protected from points.</p></div>
       <div class="col"><h3>Rebuttal</h3><p>Rebuttal means answering the strongest arguments of the other side, not the weakest. A rebuttal explains why an argument is wrong, why it matters less than claimed, or why it supports the other side.</p></div>
-      <div class="col"><h3>Judging</h3><p>In British Parliamentary debate, judges assess matter (the content of arguments), manner (delivery) and method (structure and use of time). Other formats weigh these elements differently.</p></div>
+      <div class="col"><h3>Judging</h3><p>Judges commonly assess matter (the content of arguments), manner (delivery) and method (structure and use of time). Formats weigh these elements differently.</p></div>
     </div>
     <dl class="pairs">
       <div><dt>Policy motions</dt><dd>Propose an action. Example: This house would make attendance optional in college.</dd></div>
@@ -416,8 +227,8 @@ html[lang="hi"] :is(.b1,.b2){font-family:"Noto Sans Devanagari",sans-serif;font-
       <li><time>12th and 13th centuries, Europe</time><h3>The medieval disputation</h3><p>Universities in Paris, Oxford and Bologna made the disputatio part of teaching. A master stated a position, answered objections and gave a ruling.</p></li>
       <li><time>1815 and 1823, Britain</time><h3>The Cambridge Union and the Oxford Union</h3><p>Student societies adopted the manner of the House of Commons, with a motion, speakers for and against, and a vote. The Oxford Union also gave its name to the Oxford debate format.</p></li>
       <li><time>1828, Calcutta</time><h3>Derozio and the Academic Association</h3><p>Henry Derozio, a teacher at Hindu College, led students in debates on religion, society and politics. The Academic Association was an early student debating forum in Bengal.</p></li>
-      <li><time>1981 onwards</time><h3>World Universities Debating Championship</h3><p>The first championship was held in Glasgow in 1981. It standardised British Parliamentary debating for university teams around the world.</p></li>
-      <li><time>Today</time><h3>Colleges across Kolkata and Asia</h3><p>British Parliamentary is the format of the World Universities Debating Championship. Asian Parliamentary is widely used in tournaments across Asia. Oxford-style debates are common in public events and inter-college contests.</p></li>
+      <li><time>1981 onwards</time><h3>World Universities Debating Championship</h3><p>The first championship was held in Glasgow in 1981. It brought university teams from around the world together in one tournament.</p></li>
+      <li><time>Today</time><h3>Colleges across Kolkata and Asia</h3><p>Oxford-style debates are common in public events and inter-college contests.</p></li>
     </ol>
   </section>
 
@@ -425,7 +236,7 @@ html[lang="hi"] :is(.b1,.b2){font-family:"Noto Sans Devanagari",sans-serif;font-
     <h2>Upcoming events</h2>
     <div class="events">
       <div class="ev"><time>Date to be set</time><div><h3>UNMUTE ’27 - Elocution, extempore and debate</h3><p>Teams from the college participate in a battle of eloquence and logic.</p><div class="pvrow"><button type="button" class="pv" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7M21 3l-8 8M10 21H3v-7M3 21l8-8"/></svg><span>View poster</span></button><a class="rg" href="https://tally.so/r/7XN89P" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Register</span></a></div></div></div>
-      <div class="ev"><time>Date to be set</time><div><h3>Intra-college Oxford debate</h3><p>Teams from the college argue for and against the motion.</p></div></div>
+      <div class="ev"><time>Date to be set</time><div><h3>Intra-college debate competition</h3><p>Teams from the college argue for and against the motion.</p></div></div>
       
       
     </div>
@@ -570,7 +381,7 @@ html[lang="hi"] :is(.b1,.b2){font-family:"Noto Sans Devanagari",sans-serif;font-
 <script>
 (function(){
   var T=[
-  ["nav div a",["ফরম্যাট","শ্রেণিবিভাগ","গাইড","কীভাবে চলে","ইতিহাস","অনুষ্ঠান","যোগ দিন"],["प्रारूप","वर्गीकरण","गाइड","यह कैसे काम करता है","इतिहास","कार्यक्रम","जुड़ें"]],
+  ["nav div a",["আমরা যা করি","কীভাবে চলে","ইতিহাস","অনুষ্ঠান","যোগ দিন"],["हम क्या करते हैं","यह कैसे काम करता है","इतिहास","कार्यक्रम","जुड़ें"]],
   [".hero .p span",["প্রস্তাবনা পক্ষ"],["प्रस्ताव पक्ष"]],
   [".hero .o span",["বিপক্ষ"],["विपक्ष"]],
   [".hero .p strong",["এই সভা বিশ্বাস করে"],["यह सदन मानता है"]],
@@ -580,28 +391,24 @@ html[lang="hi"] :is(.b1,.b2){font-family:"Noto Sans Devanagari",sans-serif;font-
   ["header .lead",["কলকাতার বিদ্যাসাগর কলেজের বিতর্ক সংসদ। আমরা একসঙ্গে বসে বক্তৃতার অনুশীলন করি, সময়ের সীমার মধ্যে যুক্তি সাজাই এবং ইংরেজি, বাংলা ও হিন্দিতে প্রতিযোগিতা করি।"],["कोलकाता के विद्यासागर कॉलेज की वाद-विवाद सोसायटी। हम सार्वजनिक भाषण का अभ्यास करने, समय-सीमा में अपना पक्ष तैयार करने और अंग्रेज़ी, बांग्ला व हिंदी में प्रतियोगिता करने के लिए मिलते हैं।"]],
   [".next .nl",["এরপর"],["अगला"]],
   [".jump a",["অনুষ্ঠানসূচিতে যান"],["कार्यक्रम सूची पर जाएँ"]],
-  ["#formats h2",["আমরা যে বিতর্ক ফরম্যাটের অনুশীলন করি"],["जिन वाद-विवाद प्रारूपों का हम अभ्यास करते हैं"]],
-  ["#formats .col h3",["","","","তাৎক্ষণিক বক্তৃতা ও বাচনশিল্প"],["","","","तात्कालिक भाषण और वक्तृत्व कला"]],
-  ["#formats .col p",["এক ঘরে দুজন করে চারটি দল। প্রতিটি দল নিজের অবস্থানের পক্ষে এবং বাকি তিন দলের বিপক্ষে যুক্তি দেয়।","তিনজন করে দুটি দল, সঙ্গে উত্তর-বক্তৃতা। এই ফরম্যাটে স্পষ্ট কাঠামো ও সরাসরি সংঘাতের মূল্য বেশি।","দুটি দল প্রস্তাবের পক্ষে ও বিপক্ষে যুক্তি দেয়। বিতর্কের আগে ও পরে শ্রোতারা ভোট দেন, আর যে দল বেশি মত বদলাতে পারে সে জেতে।","যাঁরা ছোট করে শুরু করতে চান তাঁদের জন্য ইংরেজি, বাংলা ও হিন্দিতে প্রস্তুত ও তাৎক্ষণিক সংক্ষিপ্ত বক্তৃতা।"],["एक कमरे में दो-दो सदस्यों की चार टीमें। हर टीम अपने रुख़ के पक्ष में और बाकी तीनों के विरुद्ध तर्क देती है।","तीन-तीन सदस्यों की दो टीमें, साथ में उत्तर-भाषण। यह प्रारूप स्पष्ट ढाँचे और सीधे टकराव को महत्व देता है।","दो टीमें प्रस्ताव के पक्ष और विपक्ष में तर्क देती हैं। बहस से पहले और बाद में श्रोता मतदान करते हैं, और जो पक्ष ज़्यादा लोगों की राय बदलता है वही जीतता है।","जो सदस्य छोटे स्तर से शुरुआत करना चाहते हैं, उनके लिए अंग्रेज़ी, बांग्ला और हिंदी में तैयार और तात्कालिक छोटे भाषण।"]],
-  ["#classes h2",["ফরম্যাটের শ্রেণিবিভাগ"],["प्रारूपों का वर्गीकरण"]],
+  ["#formats h2",["আমরা যা করি"],["हम क्या करते हैं"]],
+  ["#formats .col h3",["বিতর্ক","তাৎক্ষণিক বক্তৃতা ও বাচনশিল্প"],["वाद-विवाद","तात्कालिक भाषण और वक्तृत्व कला"]],
+  ["#formats .col p",["সংসদ প্রতিযোগিতামূলক বিতর্কের অনুশীলন করে, প্রধানত Oxford ফরম্যাটে। British Parliamentary ও Asian Parliamentary-র মতো অন্য ফরম্যাটও আছে, তবে সংসদ সেগুলিতে মনোনিবেশ করে না। Oxford ফরম্যাট বাগ্মিতা, যুক্তি, বাকশৈলী ও বলার ধরনের অন্যান্য উপাদানের ওপর বেশি জোর দেয়।","যাঁরা ছোট করে শুরু করতে চান তাঁদের জন্য ইংরেজি, বাংলা ও হিন্দিতে প্রস্তুত ও তাৎক্ষণিক সংক্ষিপ্ত বক্তৃতা।"],["सोसायटी प्रतिस्पर्धी वाद-विवाद का अभ्यास करती है, मुख्यतः Oxford प्रारूप में। British Parliamentary और Asian Parliamentary जैसे अन्य प्रारूप भी हैं, पर सोसायटी उन पर ध्यान केंद्रित नहीं करती। Oxford प्रारूप वाक्पटुता, तर्क, भाषण-कला और बोलने की शैली के अन्य तत्वों पर अधिक बल देता है।","जो सदस्य छोटे स्तर से शुरुआत करना चाहते हैं, उनके लिए अंग्रेज़ी, बांग्ला और हिंदी में तैयार और तात्कालिक छोटे भाषण।"]],
   [".wm .b1",["বিদ্যাসাগর কলেজ","বিদ্যাসাগর কলেজ"],["विद्यासागर कॉलेज","विद्यासागर कॉलेज"]],
   [".wm .b2",["বিতর্ক সংসদ","বিতর্ক সংসদ"],["वाद-विवाद सोसायटी","वाद-विवाद सोसायटी"]],
-  ["#classes .lead",["বিতর্কের ফরম্যাটগুলি দলের আকার, প্রস্তুতির সময়, ফল কে ঠিক করে এবং বক্তারা একা কথা বলেন কি না তাতে আলাদা। টুর্নামেন্টভেদে সময় বদলায়, তাই সারণিতে সাধারণ মান দেওয়া হয়েছে।"],["वाद-विवाद के प्रारूप टीम के आकार, तैयारी के समय, नतीजा कौन तय करता है और वक्ता अकेले बोलते हैं या नहीं, इन बातों में अलग होते हैं। समय-सीमा टूर्नामेंट के अनुसार बदलती है, इसलिए तालिका में सामान्य मान दिए गए हैं।"]],
-  ["#classes thead th",["ফরম্যাট","অংশগ্রহণকারী","প্রস্তুতি","ফল নির্ধারণ করেন","আরও জানুন"],["प्रारूप","प्रतिभागी","तैयारी","निर्णय कौन करता है","और जानें"]],
-  ["#classes tbody td:nth-child(-n+4)",["","এক রাউন্ডে দুজন করে চারটি দল। ওপেনিং গভর্নমেন্ট, ওপেনিং অপজিশন, ক্লোজিং গভর্নমেন্ট ও ক্লোজিং অপজিশন প্রত্যেকে প্রায় সাত মিনিটের দুটি করে বক্তৃতা দেয়।","প্রস্তাব ঘোষণার প্রায় ১৫ মিনিট পর","একটি প্যানেল চারটি দলকে প্রথম থেকে চতুর্থ ক্রমে সাজায়","","তিনজন করে দুটি দল। প্রতিটি বক্তা একটি মূল বক্তৃতা দেয়, আর প্রতি দলের একজন ছোট উত্তর-বক্তৃতা দেয়।","সাধারণত প্রস্তাব ঘোষণার ৩০ মিনিট পর","একটি প্যানেল বিজয়ী দল বেছে নেয়","","দুটি দল; বক্তার সংখ্যা আয়োজকেরা ঠিক করেন। বক্তৃতার পর প্রায়ই শ্রোতাদের প্রশ্ন থাকে।","প্রায়ই আগে থেকে প্রস্তুত, কারণ প্রস্তাব সাধারণত আগেই জানানো হয়","শ্রোতারা আগে ও পরে ভোট দেন; বেশি মত বদলাতে পারলে সেই দল জেতে","তাৎক্ষণিক বক্তৃতা","একজন বক্তা, সঙ্গে সঙ্গে দেওয়া বিষয়ে।","কয়েক মিনিট বা একেবারেই নয়","একজন বিচারক বিষয়বস্তু, কাঠামো ও উপস্থাপনার নম্বর দেন","বাচনশিল্প","একজন বক্তা, নিজের লেখা বা আবৃত্তি করা প্রস্তুত অংশ উপস্থাপন করেন।","বাড়িতে প্রস্তুত","একজন বিচারক কণ্ঠ, উচ্চারণ, গতি ও অভিব্যক্তির নম্বর দেন"],["","एक राउंड में दो-दो सदस्यों की चार टीमें। ओपनिंग गवर्नमेंट, ओपनिंग अपोज़िशन, क्लोज़िंग गवर्नमेंट और क्लोज़िंग अपोज़िशन, हर टीम लगभग सात मिनट के दो भाषण देती है।","प्रस्ताव की घोषणा के लगभग 15 मिनट बाद","एक पैनल चारों टीमों को पहले से चौथे क्रम में रखता है","","तीन-तीन सदस्यों की दो टीमें। हर वक्ता एक मुख्य भाषण देता है और हर टीम का एक वक्ता छोटा उत्तर-भाषण देता है।","आमतौर पर प्रस्ताव की घोषणा के 30 मिनट बाद","एक पैनल विजेता टीम चुनता है","","दो टीमें; वक्ताओं की संख्या आयोजक तय करते हैं। भाषणों के बाद अक्सर श्रोताओं के सवाल होते हैं।","अक्सर पहले से तैयार, क्योंकि प्रस्ताव आमतौर पर पहले बाँट दिया जाता है","श्रोता पहले और बाद में मतदान करते हैं; बड़ा बदलाव लाने वाला पक्ष जीतता है","तात्कालिक भाषण","एक वक्ता, मौके पर दिए गए विषय पर।","कुछ मिनट या बिल्कुल नहीं","एक निर्णायक विषय-वस्तु, संरचना और प्रस्तुति के अंक देता है","वक्तृत्व कला","एक वक्ता, मौलिक या कंठस्थ तैयार अंश प्रस्तुत करता है।","घर पर तैयार","एक निर्णायक स्वर, उच्चारण, गति और भाव-भंगिमा के अंक देता है"]],
-  ["#classes .go",["আরও জানুন","আরও জানুন","আরও জানুন"],["और जानें","और जानें","और जानें"]],
-  ["#classes dt",["বক্তার সংখ্যা অনুযায়ী","প্রস্তুতি অনুযায়ী","ফল কে ঠিক করে সেই অনুযায়ী","ভাষা অনুযায়ী"],["वक्ताओं की संख्या के आधार पर","तैयारी के आधार पर","निर्णय कौन करता है, इसके आधार पर","भाषा के आधार पर"]],
-  ["#classes dd",["দলভিত্তিক ফরম্যাট: British Parliamentary, Asian Parliamentary ও Oxford। একক ফরম্যাট: তাৎক্ষণিক বক্তৃতা ও বাচনশিল্প।","তাৎক্ষণিক: তাৎক্ষণিক বক্তৃতা ও পার্লামেন্টারি ফরম্যাট, যেখানে বিতর্কের ঠিক আগে প্রস্তাব ঘোষণা হয়। প্রস্তুত: বাচনশিল্প ও অধিকাংশ Oxford বিতর্ক।","পার্লামেন্টারি ফরম্যাটে বিচারকমণ্ডলী ফল ঠিক করেন। Oxford বিতর্কে ঠিক করেন শ্রোতারা। একক বক্তাদের নম্বর দেন একজন বিচারক।","সংসদে ইংরেজি, বাংলা ও হিন্দিতে সেশন হয়।"],["टीम प्रारूप: British Parliamentary, Asian Parliamentary और Oxford। व्यक्तिगत प्रारूप: तात्कालिक भाषण और वक्तृत्व कला।","तात्कालिक: तात्कालिक भाषण और पार्लियामेंटरी प्रारूप, जिनमें प्रस्ताव बहस से कुछ ही पहले घोषित होता है। तैयार: वक्तृत्व कला और अधिकांश Oxford बहसें।","पार्लियामेंटरी प्रारूपों में निर्णायकों का पैनल फैसला करता है। Oxford बहसों में श्रोता तय करते हैं। व्यक्तिगत वक्ताओं को एक निर्णायक अंक देता है।","सोसायटी के सत्र अंग्रेज़ी, बांग्ला और हिंदी में होते हैं।"]],
   ["#basics .col h3",["প্রস্তাব","প্রমাণের দায়","বক্তৃতা","পয়েন্ট অব ইনফরমেশন","খণ্ডন","বিচার"],["प्रस्ताव","प्रमाण का भार","भाषण","पॉइंट ऑफ़ इन्फ़ॉर्मेशन","खंडन","निर्णय"]],
-  ["#basics .col p",["প্রতিটি বিতর্ক শুরু হয় একটি বিবৃতি দিয়ে, যেমন “এই সভা অষ্টম শ্রেণির নিচের ছাত্রছাত্রীদের জন্য প্রাইভেট টিউশন নিষিদ্ধ করবে।” এক পক্ষ প্রস্তাবের পক্ষে, অন্য পক্ষ বিপক্ষে বলে, বক্তারা ব্যক্তিগতভাবে যা-ই ভাবুন।","প্রস্তাবনা পক্ষকে দেখাতে হবে যে প্রস্তাবটি গ্রহণ করা উচিত। বিপক্ষকে দেখাতে হবে যে উচিত নয়। প্রতিটি পক্ষ সংজ্ঞা, যুক্তি ও উদাহরণ দিয়ে নিজের বক্তব্য গড়ে তোলে।","বক্তারা নির্দিষ্ট ক্রমে সময়-বাঁধা বক্তৃতা দেন। প্রথম বক্তারা বক্তব্য সাজান, মাঝের বক্তারা তা বাড়ান ও অন্য পক্ষকে উত্তর দেন, আর শেষ বক্তারা বিতর্কের সারসংক্ষেপ করেন।","পার্লামেন্টারি ফরম্যাটে অন্য পক্ষের বক্তা উঠে দাঁড়িয়ে ছোট প্রশ্ন বা চ্যালেঞ্জ জানাতে পারেন। যিনি বলছেন তিনি তা নিতে বা না নিতে পারেন। প্রতিটি বক্তৃতার প্রথম ও শেষ মিনিটে এমন প্রশ্ন করা যায় না।","খণ্ডন মানে অন্য পক্ষের সবচেয়ে দুর্বল নয়, সবচেয়ে শক্তিশালী যুক্তির উত্তর দেওয়া। খণ্ডনে বোঝানো হয় কেন যুক্তিটি ভুল, কেন তা দাবির চেয়ে কম গুরুত্বপূর্ণ, অথবা কেন তা উল্টো পক্ষকেই সমর্থন করে।","British Parliamentary বিতর্কে বিচারকেরা বিষয়বস্তু (যুক্তির বিষয়), উপস্থাপনা (বলার ধরন) ও পদ্ধতি (কাঠামো ও সময়ের ব্যবহার) বিচার করেন। অন্য ফরম্যাটে এগুলোর গুরুত্ব আলাদা।"],["हर बहस एक कथन से शुरू होती है, जैसे “यह सदन कक्षा 8 से नीचे के विद्यार्थियों के लिए निजी ट्यूशन पर रोक लगाएगा।” एक पक्ष प्रस्ताव का समर्थन करता है और दूसरा विरोध, चाहे वक्ता निजी तौर पर कुछ भी सोचें।","प्रस्ताव पक्ष को दिखाना होता है कि प्रस्ताव स्वीकार होना चाहिए। विपक्ष को दिखाना होता है कि नहीं होना चाहिए। हर पक्ष परिभाषाओं, तर्कों और उदाहरणों से अपना पक्ष गढ़ता है।","वक्ता तय क्रम में समय-सीमा वाले भाषण देते हैं। पहले वक्ता पक्ष रखते हैं, बीच के वक्ता उसे आगे बढ़ाकर दूसरे पक्ष को जवाब देते हैं, और अंतिम वक्ता बहस का सार समेटते हैं।","पार्लियामेंटरी प्रारूपों में दूसरे पक्ष का वक्ता खड़े होकर छोटा प्रश्न या चुनौती रख सकता है। बोलने वाला उसे स्वीकार या अस्वीकार कर सकता है। हर भाषण के पहले और आख़िरी मिनट में ऐसे प्रश्न नहीं पूछे जा सकते।","खंडन का मतलब दूसरे पक्ष के सबसे कमज़ोर नहीं, सबसे मज़बूत तर्कों का जवाब देना है। खंडन बताता है कि तर्क क्यों ग़लत है, दावे से कम महत्त्व का क्यों है, या दूसरे पक्ष का ही समर्थन क्यों करता है।","British Parliamentary बहस में निर्णायक विषय-वस्तु (तर्कों की सामग्री), शैली (प्रस्तुति) और पद्धति (संरचना व समय का उपयोग) परखते हैं। अन्य प्रारूपों में इनका महत्त्व अलग होता है।"]],
+  ["#basics .col p",["প্রতিটি বিতর্ক শুরু হয় একটি বিবৃতি দিয়ে, যেমন “এই সভা অষ্টম শ্রেণির নিচের ছাত্রছাত্রীদের জন্য প্রাইভেট টিউশন নিষিদ্ধ করবে।” এক পক্ষ প্রস্তাবের পক্ষে, অন্য পক্ষ বিপক্ষে বলে, বক্তারা ব্যক্তিগতভাবে যা-ই ভাবুন।","প্রস্তাবনা পক্ষকে দেখাতে হবে যে প্রস্তাবটি গ্রহণ করা উচিত। বিপক্ষকে দেখাতে হবে যে উচিত নয়। প্রতিটি পক্ষ সংজ্ঞা, যুক্তি ও উদাহরণ দিয়ে নিজের বক্তব্য গড়ে তোলে।","বক্তারা নির্দিষ্ট ক্রমে সময়-বাঁধা বক্তৃতা দেন। প্রথম বক্তারা বক্তব্য সাজান, মাঝের বক্তারা তা বাড়ান ও অন্য পক্ষকে উত্তর দেন, আর শেষ বক্তারা বিতর্কের সারসংক্ষেপ করেন।","কিছু ফরম্যাটে অন্য পক্ষের বক্তা উঠে দাঁড়িয়ে ছোট প্রশ্ন বা চ্যালেঞ্জ জানাতে পারেন। যিনি বলছেন তিনি তা নিতে বা না নিতে পারেন। প্রতিটি বক্তৃতার প্রথম ও শেষ মিনিটে এমন প্রশ্ন করা যায় না।","খণ্ডন মানে অন্য পক্ষের সবচেয়ে দুর্বল নয়, সবচেয়ে শক্তিশালী যুক্তির উত্তর দেওয়া। খণ্ডনে বোঝানো হয় কেন যুক্তিটি ভুল, কেন তা দাবির চেয়ে কম গুরুত্বপূর্ণ, অথবা কেন তা উল্টো পক্ষকেই সমর্থন করে।","বিচারকেরা সাধারণত বিষয়বস্তু (যুক্তির বিষয়), উপস্থাপনা (বলার ধরন) ও পদ্ধতি (কাঠামো ও সময়ের ব্যবহার) বিচার করেন। ফরম্যাট অনুযায়ী এগুলোর গুরুত্ব আলাদা।"],["हर बहस एक कथन से शुरू होती है, जैसे “यह सदन कक्षा 8 से नीचे के विद्यार्थियों के लिए निजी ट्यूशन पर रोक लगाएगा।” एक पक्ष प्रस्ताव का समर्थन करता है और दूसरा विरोध, चाहे वक्ता निजी तौर पर कुछ भी सोचें।","प्रस्ताव पक्ष को दिखाना होता है कि प्रस्ताव स्वीकार होना चाहिए। विपक्ष को दिखाना होता है कि नहीं होना चाहिए। हर पक्ष परिभाषाओं, तर्कों और उदाहरणों से अपना पक्ष गढ़ता है।","वक्ता तय क्रम में समय-सीमा वाले भाषण देते हैं। पहले वक्ता पक्ष रखते हैं, बीच के वक्ता उसे आगे बढ़ाकर दूसरे पक्ष को जवाब देते हैं, और अंतिम वक्ता बहस का सार समेटते हैं।","कुछ प्रारूपों में दूसरे पक्ष का वक्ता खड़े होकर छोटा प्रश्न या चुनौती रख सकता है। बोलने वाला उसे स्वीकार या अस्वीकार कर सकता है। हर भाषण के पहले और आख़िरी मिनट में ऐसे प्रश्न नहीं पूछे जा सकते।","खंडन का मतलब दूसरे पक्ष के सबसे कमज़ोर नहीं, सबसे मज़बूत तर्कों का जवाब देना है। खंडन बताता है कि तर्क क्यों ग़लत है, दावे से कम महत्त्व का क्यों है, या दूसरे पक्ष का ही समर्थन क्यों करता है।","निर्णायक आम तौर पर विषय-वस्तु (तर्कों की सामग्री), शैली (प्रस्तुति) और पद्धति (संरचना व समय का उपयोग) परखते हैं। प्रारूप के अनुसार इनका महत्त्व अलग होता है।"]],
   ["#basics dt",["নীতিগত প্রস্তাব","মূল্যবোধের প্রস্তাব","অনুতাপের প্রস্তাব","তুলনামূলক প্রস্তাব"],["नीति संबंधी प्रस्ताव","मूल्य संबंधी प्रस्ताव","खेद के प्रस्ताव","तुलनात्मक प्रस्ताव"]],
   ["#basics dd",["কোনো পদক্ষেপের প্রস্তাব দেয়। উদাহরণ: এই সভা কলেজে উপস্থিতি ঐচ্ছিক করবে।","কোনো কিছু ভালো না মন্দ তা জানতে চায়। উদাহরণ: এই সভা বিশ্বাস করে যে সোশ্যাল মিডিয়া ছাত্রজীবনে ভালোর চেয়ে ক্ষতিই বেশি করে।","অতীত বা বর্তমানের কোনো ঘটনা ভুল ছিল কি না জানতে চায়। উদাহরণ: এই সভা উচ্চশিক্ষায় ইংরেজির আধিপত্যের জন্য অনুতপ্ত।","দুটি বিকল্পের কোনটি ভালো তা জানতে চায়। উদাহরণ: এই সভা চূড়ান্ত পরীক্ষার চেয়ে ধারাবাহিক মূল্যায়নকে বেশি পছন্দ করে।"],["किसी कदम का प्रस्ताव रखता है। उदाहरण: यह सदन कॉलेज में उपस्थिति को वैकल्पिक बनाएगा।","पूछता है कि कोई चीज़ अच्छी है या बुरी। उदाहरण: यह सदन मानता है कि सोशल मीडिया विद्यार्थी जीवन को लाभ से अधिक हानि पहुँचाता है।","पूछता है कि कोई पिछला या मौजूदा घटनाक्रम ग़लती था या नहीं। उदाहरण: यह सदन उच्च शिक्षा में अंग्रेज़ी के वर्चस्व पर खेद व्यक्त करता है।","पूछता है कि दो विकल्पों में कौन बेहतर है। उदाहरण: यह सदन अंतिम परीक्षाओं की तुलना में सतत मूल्यांकन को प्राथमिकता देता है।"]],
-  ["#guides h2",["ফরম্যাট গাইড"],["प्रारूप गाइड"]],
   ["#basics h2",["বিতর্ক কীভাবে চলে"],["वाद-विवाद कैसे चलता है"]],
   ["#history h2",["বিতর্কের সংক্ষিপ্ত ইতিহাস"],["वाद-विवाद का संक्षिप्त इतिहास"]],
+  ["#history .lead",["সংগঠিত যুক্তিতর্কের ইতিহাস তা শেখানো বেশির ভাগ প্রতিষ্ঠানের চেয়েও পুরোনো। প্রধান ধাপগুলি এইরকম।"],["संगठित तर्क-वितर्क की परंपरा उसे सिखाने वाली अधिकांश संस्थाओं से पुरानी है। मुख्य पड़ाव इस प्रकार हैं।"]],
+  ["#history .tl time",["খ্রিস্টপূর্ব ৫ম শতক, এথেন্স", "খ্রিস্টপূর্ব ৪র্থ শতক, এথেন্স", "প্রাচীন ভারত", "খ্রিস্টপূর্ব ১ম ও খ্রিস্টীয় ১ম শতক, রোম", "১২শ ও ১৩শ শতক, ইউরোপ", "১৮১৫ ও ১৮২৩, ব্রিটেন", "১৮২৮, কলকাতা", "১৯৮১ থেকে", "আজ"],["ईसा पूर्व 5वीं शताब्दी, एथेंस", "ईसा पूर्व चौथी शताब्दी, एथेंस", "प्राचीन भारत", "ईसा पूर्व पहली और ईसा की पहली शताब्दी, रोम", "12वीं और 13वीं शताब्दी, यूरोप", "1815 और 1823, ब्रिटेन", "1828, कलकत्ता", "1981 से", "आज"]],
+  ["#history .tl h3",["প্রতিটি প্রশ্নের দুই দিক", "অ্যারিস্টটল লেখেন রেটরিক", "শাস্ত্রার্থ ও ন্যায় ঐতিহ্য", "সিসেরো ও কুইন্টিলিয়ান", "মধ্যযুগের বিতর্ক-অনুশীলন", "Cambridge Union ও Oxford Union", "ডিরোজিও ও অ্যাকাডেমিক অ্যাসোসিয়েশন", "বিশ্ববিদ্যালয় বিতর্কের বিশ্ব চ্যাম্পিয়নশিপ", "কলকাতা ও এশিয়া জুড়ে কলেজ"],["हर प्रश्न के दो पक्ष", "अरस्तू लिखते हैं रेटोरिक", "शास्त्रार्थ और न्याय परंपरा", "सिसरो और क्विंटिलियन", "मध्यकालीन विवाद-पद्धति", "Cambridge Union और Oxford Union", "डिरोज़िओ और एकेडमिक एसोसिएशन", "विश्वविद्यालय वाद-विवाद विश्व चैंपियनशिप", "कोलकाता और एशिया भर के कॉलेज"]],
+  ["#history .tl p",["প্রোটাগোরাস ও অন্য সোফিস্টরা নাগরিকদের যুক্তি দিতে শেখাতেন। প্রোটাগোরাস মনে করতেন প্রতিটি প্রশ্নের দুটি বিপরীত যুক্তি থাকে; বিতর্কীকে একটি পক্ষ দেওয়ার ধারণা এখান থেকেই এসেছে। জনসভা ও আদালত জনসমক্ষে বলাকে নাগরিক দক্ষতায় পরিণত করেছিল।", "অ্যারিস্টটল প্ররোচনার তিনটি উপায়ের কথা বলেছেন: এথোস (বক্তার বিশ্বাসযোগ্যতা), পাথোস (শ্রোতার আবেগ) ও লোগোস (যুক্তি নিজেই)। বিতর্কের বিচারকেরা আজও এই ধারণাগুলি ব্যবহার করেন।", "জনসমক্ষে দার্শনিক বিতর্ক ছিল দীর্ঘদিনের রীতি। বৃহদারণ্যক উপনিষদে যাজ্ঞবল্ক্যের প্রতিপক্ষদের উত্তর দেওয়ার কথা আছে, তাঁদের মধ্যে গার্গীও ছিলেন। ন্যায়সূত্র পরে বিতর্ককে ভাগ করে বাদ (একসঙ্গে সত্যের অনুসন্ধান), জল্প (জয়ের লক্ষ্যে বিতর্ক) ও বিতণ্ডা (নিজের কোনো পক্ষ ছাড়া আক্রমণ)।", "সিসেরো বাগ্মিতার চর্চা করতেন ও তা নিয়ে লিখেছেন। কুইন্টিলিয়ান লিখেছেন ইনস্টিটিউশিও অরাটোরিয়া, শৈশব থেকে একজন বক্তাকে গড়ে তোলার পূর্ণাঙ্গ পাঠক্রম।", "প্যারিস, Oxford ও বোলোনার বিশ্ববিদ্যালয়গুলি ডিসপুটাশিওকে শিক্ষার অংশ করেছিল। একজন শিক্ষক একটি অবস্থান তুলে ধরতেন, আপত্তির উত্তর দিতেন এবং সিদ্ধান্ত জানাতেন।", "ছাত্র সংগঠনগুলি হাউস অব কমন্সের রীতি গ্রহণ করে: একটি প্রস্তাব, পক্ষে ও বিপক্ষে বক্তা এবং একটি ভোট। Oxford Union-এর নাম থেকেই Oxford বিতর্ক ফরম্যাটের নাম এসেছে।", "হিন্দু কলেজের শিক্ষক হেনরি ডিরোজিও ছাত্রদের নিয়ে ধর্ম, সমাজ ও রাজনীতি নিয়ে বিতর্ক পরিচালনা করতেন। অ্যাকাডেমিক অ্যাসোসিয়েশন ছিল বাংলার প্রথম দিকের একটি ছাত্র বিতর্ক-মঞ্চ।", "প্রথম চ্যাম্পিয়নশিপ হয় ১৯৮১ সালে গ্লাসগোতে। এটি বিশ্বজুড়ে বিশ্ববিদ্যালয়ের দলগুলিকে একটি প্রতিযোগিতায় একত্র করেছিল।", "Oxford ধাঁচের বিতর্ক সাধারণ অনুষ্ঠান ও আন্তঃকলেজ প্রতিযোগিতায় প্রচলিত।"],["प्रोटागोरस और अन्य सोफ़िस्ट नागरिकों को तर्क करना सिखाते थे। प्रोटागोरस मानते थे कि हर प्रश्न के दो विरोधी तर्क होते हैं, और वाद-विवादकर्ता को एक पक्ष सौंपने का विचार यहीं से आया। सभा और न्यायालयों ने सार्वजनिक भाषण को नागरिक कौशल बना दिया।", "अरस्तू ने अनुनय के तीन तरीके बताए: एथोस (वक्ता की विश्वसनीयता), पैथोस (श्रोता की भावना) और लोगोस (तर्क स्वयं)। वाद-विवाद के निर्णायक आज भी इन विचारों का उपयोग करते हैं।", "सार्वजनिक दार्शनिक शास्त्रार्थ एक पुरानी परंपरा थी। बृहदारण्यक उपनिषद में याज्ञवल्क्य द्वारा चुनौती देने वालों को उत्तर देने का वर्णन है, जिनमें गार्गी भी थीं। न्यायसूत्र ने आगे चलकर वाद-विवाद को वाद (सत्य की साझा खोज), जल्प (जीतने के उद्देश्य से किया गया विवाद) और वितंडा (बिना अपना पक्ष रखे आक्रमण) में बाँटा।", "सिसरो ने वक्तृत्व कला का अभ्यास किया और उस पर लिखा। क्विंटिलियन ने इंस्टिट्यूशियो ओरेटोरिया लिखी, जो बचपन से वक्ता तैयार करने का पूर्ण पाठ्यक्रम है।", "पेरिस, Oxford और बोलोग्ना के विश्वविद्यालयों ने डिस्पुटेशियो को शिक्षण का हिस्सा बनाया। एक आचार्य अपना मत रखता, आपत्तियों का उत्तर देता और निर्णय सुनाता था।", "छात्र संगठनों ने हाउस ऑफ़ कॉमन्स की शैली अपनाई, जिसमें एक प्रस्ताव, पक्ष और विपक्ष के वक्ता और एक मतदान होता है। Oxford Union के नाम पर ही Oxford वाद-विवाद प्रारूप का नाम पड़ा।", "हिंदू कॉलेज के शिक्षक हेनरी डिरोज़िओ छात्रों को धर्म, समाज और राजनीति पर वाद-विवाद में नेतृत्व देते थे। एकेडमिक एसोसिएशन बंगाल के शुरुआती छात्र वाद-विवाद मंचों में से एक था।", "पहली चैंपियनशिप 1981 में ग्लासगो में हुई। इसने दुनिया भर की विश्वविद्यालय टीमों को एक ही प्रतियोगिता में एक साथ ला दिया।", "Oxford शैली की बहसें सार्वजनिक आयोजनों और अंतर-महाविद्यालयीय प्रतियोगिताओं में आम हैं।"]],
   ["#events h2",["আসন্ন অনুষ্ঠান"],["आगामी कार्यक्रम"]],
   ["#events .ev time",["তারিখ পরে জানানো হবে","তারিখ পরে জানানো হবে"],["तिथि बाद में तय होगी","तिथि बाद में तय होगी"]],
-  ["#events .ev h3",["UNMUTE ’27 - বক্তৃতা, তাৎক্ষণিক বক্তৃতা ও বিতর্ক","কলেজের অভ্যন্তরীণ Oxford বিতর্ক"],["UNMUTE ’27 - वक्तृत्व, तात्कालिक भाषण और वाद-विवाद","कॉलेज के भीतर Oxford वाद-विवाद"]],
+  ["#events .ev h3",["UNMUTE ’27 - বক্তৃতা, তাৎক্ষণিক বক্তৃতা ও বিতর্ক","কলেজের অভ্যন্তরীণ বিতর্ক প্রতিযোগিতা"],["UNMUTE ’27 - वक्तृत्व, तात्कालिक भाषण और वाद-विवाद","कॉलेज के भीतर वाद-विवाद प्रतियोगिता"]],
   ["#events .ev p",["কলেজের দলগুলি বাগ্মিতা ও যুক্তির লড়াইয়ে অংশ নেয়।","কলেজের দলগুলি প্রস্তাবের পক্ষে ও বিপক্ষে যুক্তি দেয়।"],["कॉलेज की टीमें वाक्पटुता और तर्क के संग्राम में भाग लेती हैं।","कॉलेज की टीमें प्रस्ताव के पक्ष और विपक्ष में तर्क देती हैं।"]],
   ["#events .note",["অনুষ্ঠানের তারিখ শীঘ্রই জানানো হবে। খবর পেতে সংসদকে ইমেইল করুন।"],["कार्यक्रमों की तिथियाँ जल्द घोषित होंगी। सूचना पाने के लिए सोसायटी को ईमेल करें।"]],
   ["#join h2",["সংসদে যোগ দিন"],["सोसायटी से जुड़ें"]],
